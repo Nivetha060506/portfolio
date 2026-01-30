@@ -1,0 +1,143 @@
+/* ================================
+   NAVBAR BACKGROUND (THEME BASED)
+================================ */
+body.dark .navbar {
+  background: linear-gradient(135deg, #020617, #020617);
+}
+
+body.light .navbar {
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+}
+
+/* ================================
+   NAVBAR WRAPPER
+================================ */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ================================
+   CONTAINER
+================================ */
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ================================
+   LOGO
+================================ */
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+/* ================================
+   NAV LINKS
+================================ */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* ================================
+   NAV BUTTON STYLE
+================================ */
+.nav-btn {
+  position: relative;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.nav-btn:hover {
+  background: rgba(56, 189, 248, 0.2);
+  color: var(--accent);
+}
+
+/* Underline animation */
+.nav-btn::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 5px;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-btn:hover::after {
+  width: 60%;
+}
+
+/* ================================
+   THEME TOGGLE BUTTON
+================================ */
+.theme-toggle {
+  margin-left: 0.8rem;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  background: linear-gradient(135deg, #38bdf8, #0284c7);
+  color: #020617;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: rotate(15deg) scale(1.1);
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.6);
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .nav-btn {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.9rem;
+  }
+}
+.nav-left {
+  display: flex;           /* 🔹 makes image + text in a row */
+  align-items: center;    /* 🔹 vertically center */
+  gap: 8px;               /* 🔹 space between photo and name */
+}
+
+.nav-avatar {
+  width: 42px;            /* 🔹 small circle */
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #38bdf8;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}

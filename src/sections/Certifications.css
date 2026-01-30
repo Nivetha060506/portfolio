@@ -1,0 +1,20 @@
+.certifications-section {
+  padding: 40px 20px;
+  text-align: left;   /* align text to left */
+}
+
+.cert-card {
+  max-width: 500px;
+  margin: 0;          /* remove auto centering */
+  background: #111;
+  color: #fff;
+  padding: 24px 28px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 255, 255, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(0, 255, 255, 0.4);
+}

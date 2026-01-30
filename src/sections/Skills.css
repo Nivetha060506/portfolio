@@ -1,0 +1,117 @@
+:root {
+  /* ===== LIGHT MODE (default) ===== */
+  --bg-section: #f1f5f9;      /* Light background */
+  --bg-card: #ffffff;
+  --text-main: #1f2933;
+  --title-color: #2563eb;
+
+  --btn-bg: #ffffff;
+  --btn-text: #2563eb;
+  --btn-border: #2563eb;
+
+  --btn-hover-bg: #2563eb;
+  --btn-hover-text: #ffffff;
+
+  --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.06);
+  --shadow-glow: 0 10px 22px rgba(37, 99, 235, 0.35);
+}
+
+/* ===== DARK MODE ===== */
+body.light {
+  --bg-section: #f1f5f9;
+  --bg-card: #ffffff;
+  --text-main: #1f2933;
+  --title-color: #2563eb;
+
+  --btn-bg: #ffffff;
+  --btn-text: #2563eb;
+  --btn-border: #2563eb;
+
+  --btn-hover-bg: #2563eb;
+  --btn-hover-text: #ffffff;
+
+  --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.06);
+  --shadow-glow: 0 10px 22px rgba(37, 99, 235, 0.35);
+}
+
+body.dark {
+  --bg-section: #0f172a;
+  --bg-card: #1e293b;
+  --text-main: #e5e7eb;
+  --title-color: #60a5fa;
+
+  --btn-bg: transparent;
+  --btn-text: #60a5fa;
+  --btn-border: #60a5fa;
+
+  --btn-hover-bg: #60a5fa;
+  --btn-hover-text: #0f172a;
+
+  --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 10px 22px rgba(96, 165, 250, 0.45);
+}
+
+/* ===== SKILLS SECTION ===== */
+.skills-section {
+  background: var(--bg-section);
+  padding: 80px 20px;
+  transition: background 0.3s ease;
+}
+
+.skills-section h2 {
+  text-align: left;
+  color: var(--title-color);
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+}
+
+.skills-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.skill-category {
+  background: var(--bg-card);
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-category:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-glow);
+}
+
+.skill-category h3 {
+  text-align: center;
+  color: var(--title-color);
+  margin-bottom: 16px;
+}
+
+.skill-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.skill-btn {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 2px solid var(--btn-border);
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.skill-btn:hover {
+  background: var(--btn-hover-bg);
+  color: var(--btn-hover-text);
+  transform: scale(1.08);
+}

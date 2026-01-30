@@ -1,24 +1,43 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState, useEffect } from "react";
+
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+
+import Home from "./sections/Home";
+import About from "./sections/About";
+import Education from "./sections/Educations";
+import Skills from "./sections/Skills";
+import Projects from "./sections/Projects";
+import Certifications from "./sections/Certifications";
+import Contact from "./sections/Contact";
+
+import "./App.css";
 
 function App() {
+  const [theme, setTheme] = useState("dark");
+
+  useEffect(() => {
+    document.body.className = theme;
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme(theme === "dark" ? "light" : "dark");
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Navbar theme={theme} toggleTheme={toggleTheme} />
+
+      <Home />
+      <About />
+      <Education />
+      <Skills />
+      <Projects />
+      <Certifications />
+      <Contact />
+
+      <Footer />
+    </>
   );
 }
 
